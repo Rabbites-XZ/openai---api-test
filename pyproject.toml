@@ -1,0 +1,12 @@
+[project]
+name = "orbit-responses"
+version = "0.1.0"
+description = "Orbit 的 Python Responses API 练习"
+requires-python = ">=3.11"
+dependencies = [
+    "openai==3.76.1",
+    "python-dotenv>=1.1,<2",
+    "python-docx>=1.2,<2",
+    "socksio>=1.0,<2",
+    "httpx2>=2,<3",
+]

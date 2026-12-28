@@ -1,0 +1,18 @@
+# Local secrets and test output
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+results/
+screenshots/
+.venv/
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+~$*
